@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LuxeCare Clinic | Premium Website Demo</title>
+  <meta name="description" content="Premium website demo with advanced layout, booking UI, services, testimonials, FAQ, and polished animations." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-whatsapp">WhatsApp</div>
+  <header class="glass-wrap">
+    <nav>
+      <div class="brand">LuxeCare<span> Clinic</span></div>
+      <div class="navlinks"><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#booking">Booking</a><a href="#faq">FAQ</a></div>
+      <button onclick="scrollToBooking()">Book Appointment</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="orb one"></div><div class="orb two"></div>
+    <div class="hero-text reveal">
+      <p class="eyebrow">Premium Package Demo</p>
+      <h1>Premium Digital Presence For Serious Businesses</h1>
+      <p class="sub">A high-converting website style for clinics, hotels, premium salons, real estate, agencies, institutes, and service brands.</p>
+      <div class="hero-actions"><button onclick="scrollToBooking()">Schedule Visit</button><a href="#services">Explore Services</a></div>
+      <div class="stats"><div><b>4.9★</b><span>Rating</span></div><div><b>10k+</b><span>Customers</span></div><div><b>24/7</b><span>Support</span></div></div>
+    </div>
+    <div class="dashboard reveal">
+      <div class="dash-top"><span></span><span></span><span></span></div>
+      <h3>Appointment Dashboard</h3>
+      <div class="slot active">Today · 5:30 PM · Available</div>
+      <div class="slot">Tomorrow · 11:00 AM · Available</div>
+      <div class="slot">Friday · 7:00 PM · Limited</div>
+      <div class="progress"><span></span></div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <p class="eyebrow">Services</p>
+    <h2>Designed To Look Expensive</h2>
+    <div class="premium-grid">
+      <article><h3>Online Booking</h3><p>Appointment form, WhatsApp CTA, and enquiry capture for leads.</p></article>
+      <article><h3>Service Pages</h3><p>Detailed service cards with pricing, benefits, and trust-building content.</p></article>
+      <article><h3>Local SEO Ready</h3><p>Location keywords, fast loading, mobile responsive sections, and structured pages.</p></article>
+      <article><h3>Admin Upgrade</h3><p>Can be extended with Django dashboard, bookings, blogs, and customer records.</p></article>
+    </div>
+  </section>
+
+  <section class="section doctors" id="doctors">
+    <div><p class="eyebrow">Experts</p><h2>Meet Our Specialists</h2><p>Premium clients need credibility. This section builds trust instantly.</p></div>
+    <div class="doctor-card"><div class="avatar">DR</div><h3>Dr. A. Sharma</h3><p>Skin & Wellness Specialist</p></div>
+    <div class="doctor-card"><div class="avatar">DR</div><h3>Dr. N. Verma</h3><p>General Consultant</p></div>
+  </section>
+
+  <section class="section booking" id="booking">
+    <div>
+      <p class="eyebrow">Booking</p>
+      <h2>Book An Appointment</h2>
+      <p>This premium package can include email alerts, WhatsApp enquiry, admin panel, payment link, blog, or full backend.</p>
+    </div>
+    <form>
+      <input placeholder="Full Name" required>
+      <input placeholder="Phone Number" required>
+      <select><option>Select Service</option><option>Consultation</option><option>Skin Care</option><option>Health Checkup</option></select>
+      <textarea placeholder="Message"></textarea>
+      <button>Request Booking</button>
+    </form>
+  </section>
+
+  <section class="section faq" id="faq">
+    <p class="eyebrow">FAQ</p>
+    <h2>Common Questions</h2>
+    <details open><summary>Can this website have an admin panel?</summary><p>Yes. It can be upgraded using Django with login, bookings, database, and dashboard.</p></details>
+    <details><summary>Can clients get leads from this?</summary><p>Yes. Forms can send leads to email, WhatsApp, Google Sheets, or database.</p></details>
+    <details><summary>Can it connect to a custom domain?</summary><p>Yes. The site can be connected to a custom .com or .in domain after deployment.</p></details>
+  </section>
+
+  <footer>© 2026 LuxeCare Clinic. Premium website demo by Your Agency.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
